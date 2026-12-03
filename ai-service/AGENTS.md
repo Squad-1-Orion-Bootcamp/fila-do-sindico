@@ -14,6 +14,7 @@ uv add <pacote>          # nunca pip install
 
 ## Estrutura
 
+- `app/alerta.py` — `POST /alerta`: alerta de urgente pelo WhatsApp, via Twilio (SQUAD1-115); simulado fora da prod (`ALERTA_ENVIAR`), uma mensagem a cada 3 s e até 50 por dia
 - `app/main.py` — rotas (`GET /health`; `POST /classificar`, com o mesmo `X-Webhook-Secret` do webhook)
 - `app/webhook.py` — `POST /webhook`: aviso do gatilho do banco (segredo, 202, classificação em
   segundo plano)
